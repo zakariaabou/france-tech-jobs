@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-11-28 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-11-29 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 32 of 32 candidates (limit: 100). Region: international.
 
