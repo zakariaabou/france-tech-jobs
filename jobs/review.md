@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-11-30 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-01 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 100 of 240 candidates (limit: 100). France appears first, followed by international and unknown locations.
 
@@ -10,6 +10,10 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sia | Applied AI Engineer | AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000164295019-applied-ai-engineer) |
+| Scalian | Développeur Java-springboot H/F | Software Engineering | Vannes, Bretagne, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164350919-developpeur-java-springboot-h-f) |
+| Scalian | Data Engineer H/F | Data Engineering | Vannes, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164355599-data-engineer-h-f) |
+| NEXTON | Data Engineer IA Générative H/F | Data Engineering, AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164323516-data-engineer-ia-generative-h-f) |
 | Scaleway | Storage - Software Engineer - Block | Software Engineering | Paris | unknown | Experience level not confirmed | scaleway | [Apply](https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348/apply) |
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Lyon, Auvergne-Rhône-Alpes, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066005-developpeur-java-angular-h-f) |
 | NEXTON | Développeur Full Stack Java / React H/F | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066614-developpeur-full-stack-java-react-h-f) |
@@ -31,7 +35,6 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Paris, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267144004) |
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Bordeaux, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267146004) |
 | Caisse d'Epargne Hauts de France | IA Engineer (H/F) | AI Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/ia-engineer-h-f) |
-| VO2 Group | \[VO2 Finance\] - Développeur junior C# .net Front-Office | Software Engineering | Paris, France | unknown | Experience level not confirmed | vo2-group | [Apply](https://jobs.lever.co/vo2-group/a6da88e6-c45d-47eb-aa3b-3c13648eaa25/apply) |
 | Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162041239-ingenieur-logiciel-embarque-h-f) |
 | Scalian | Développeur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162039376-developpeur-logiciel-embarque-h-f) |
 | Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162041690-developpeur-c-rust-h-f-) |
@@ -45,7 +48,6 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 | NEXTON | Data Engineer H/F | Data Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000161857649-data-engineer-h-f) |
 | Meritis | Développeur Java Expérimenté (H/F) | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000161862214-developpeur-java-experimente-h-f-) |
 | Sia | Data Engineer | Data Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000161494024-data-engineer) |
-| Sia | Applied AI Engineer | AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000161494629-applied-ai-engineer) |
 | Scalian | Data Engineer  H/F | Data Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112213189-data-engineer-h-f) |
 | Mirakl Labs | Data Engineer (CDI) | Data Engineering | Paris, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6261076004) |
 | Iliad / Free | Platform Engineer / SRE - Paris - H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000149547384-platform-engineer-sre-paris-h-f) |
@@ -108,5 +110,3 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 | Scalian | Data Engineer H/F, 3 ans d'expérience minimum  | Data Engineering | Neuilly-sur-Seine, IDF, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000107517070-data-engineer-h-f-3-ans-d-experience-minimum-) |
 | Scalian | Data Engineer H/F | Data Engineering | Marseille, Sélectionnez..., France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000122639689-data-engineer-h-f) |
 | Scalian | Data Engineer H/F | Data Engineering | Nantes, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000155052052-data-engineer-h-f) |
-| Scalian | Data Engineer ETL / Apache Airflow (H/F) - Consulting | Data Engineering | Neuilly-sur-Seine, IDF, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000152432289-data-engineer-etl-apache-airflow-h-f-consulting) |
-| Scalian | Data Engineer (H/F) - Lille | Data Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000151568934-data-engineer-h-f-lille) |

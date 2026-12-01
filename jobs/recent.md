@@ -1,11 +1,13 @@
 # Recently added
 
-Last pipeline run: 2026-11-30 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-01 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| VO2 Group | \[VO2 Finance\] - Développeur IT Quant / DevOps | Paris, France | junior-mid | Unknown | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/vo2-group/7497abf8-5854-46de-9002-83688ea910e6/apply) |
+| Theodo | Graduate Software Engineer | London | junior | Unknown | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/theodo/50719697-c4ea-4936-afad-aa887da576d0/apply) |
 | Sia | Consultant - Analytics Engineer | Paris, IDF, France | junior-mid | Unknown | Full-time | Unknown | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164068239-consultant-analytics-engineer) |
 | NEXTON | Développeur Salesforce H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164065219-developpeur-salesforce-h-f) |
 | Sia | Machine learning Engineer | Maastricht, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/Sia/744000163695810-machine-learning-engineer) |
