@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-01 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-02 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 240 candidates (limit: 100). France appears first, followed by international and unknown locations.
+Showing 100 of 241 candidates (limit: 100). France appears first, followed by international and unknown locations.
 
 [Home](../README.md)
 
@@ -10,6 +10,9 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164511459-ingenieur-logiciel-embarque-h-f) |
+| Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164507974-developpeur-c-rust-h-f-) |
+| SFEIR | Java Software Engineer – Deviens un développeur augmenté | Software Engineering | Bordeaux | unknown | Experience level not confirmed | sfeir | [Apply](https://jobs.lever.co/sfeir/c772ea19-47df-4822-9781-2f9b7ff32688/apply) |
 | Sia | Applied AI Engineer | AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000164295019-applied-ai-engineer) |
 | Scalian | Développeur Java-springboot H/F | Software Engineering | Vannes, Bretagne, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164350919-developpeur-java-springboot-h-f) |
 | Scalian | Data Engineer H/F | Data Engineering | Vannes, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164355599-data-engineer-h-f) |
@@ -21,7 +24,6 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 | Iliad / Free | Java Software Engineer – Montpellier – H/F | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000164078929-java-software-engineer-montpellier-h-f) |
 | Iliad / Free |  Go Backend Developer - Paris - H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000164077260--go-backend-developer-paris-h-f) |
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163883189-developpeur-java-angular-h-f) |
-| Meritis | Ingénieur Data Analyst H/F) | Data Engineering | Sophia-Antipolis, , France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163903300-ingenieur-data-analyst-h-f-) |
 | NEXTON | Machine Learning Engineer H/F | AI Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163695652-machine-learning-engineer-h-f) |
 | Meritis | Développeur python Banque (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163706019-developpeur-python-banque-h-f-) |
 | Meritis | Développeur C# Finance (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163683538-developpeur-c-finance-h-f-) |
@@ -35,9 +37,7 @@ Showing 100 of 240 candidates (limit: 100). France appears first, followed by in
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Paris, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267144004) |
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Bordeaux, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267146004) |
 | Caisse d'Epargne Hauts de France | IA Engineer (H/F) | AI Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/ia-engineer-h-f) |
-| Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162041239-ingenieur-logiciel-embarque-h-f) |
 | Scalian | Développeur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162039376-developpeur-logiciel-embarque-h-f) |
-| Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162041690-developpeur-c-rust-h-f-) |
 | Scalian |  Ingénieur Logiciel Embarqué C/C++ (H/F) | Software Engineering | Toulouse, Occitanie, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162044140--ingenieur-logiciel-embarque-c-c-h-f-) |
 | Scaleway | Software Engineer AI Agents | Software Engineering | Paris | unknown | Experience level not confirmed | scaleway | [Apply](https://jobs.lever.co/scaleway/b3d95e02-d56d-41d1-a225-a01f264b781f/apply) |
 | NEXTON | Developpeur Backend H/F | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000162103533-developpeur-backend-h-f) |

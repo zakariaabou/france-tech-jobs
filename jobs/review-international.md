@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-01 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-02 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 31 of 31 candidates (limit: 100). Region: international.
+Showing 33 of 33 candidates (limit: 100). Region: international.
 
 [Home](../README.md)
 
@@ -10,6 +10,7 @@ Showing 31 of 31 candidates (limit: 100). Region: international.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | AI Engineering | United States | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
 | Mendix | Enterprise AI Engineer - EMEA - Intelligence Center X | AI Engineering | Rotterdam | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/3be1cbcf-1ab4-4309-a764-2c336d1f7f37/apply) |
 | Kpler | Data Engineer (Natural Gas) | Data Engineering | United States | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373/apply) |
 | Scalian | Software Developer | Software Engineering | Rome, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000163908139-software-developer) |
@@ -37,6 +38,7 @@ Showing 31 of 31 candidates (limit: 100). Region: international.
 | SFEIR | 📊 Data Engineer | Data Engineering | Bruxelles | unknown | Experience level not confirmed | sfeir | [Apply](https://jobs.lever.co/sfeir/aec0872a-77f7-40c7-be9c-714c37235979/apply) |
 | Meritis | Data Engineer (M/W) | Data Engineering | Porto, Porto, Portugal | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000034456836-data-engineer-m-w-) |
 | Mendix | Software Engineer- AI Platform Tooling | AI Engineering, Software Engineering | Rotterdam | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/094c4c2b-1e57-47da-b1d9-b71b778f1528/apply) |
+| Mendix | Frontend Engineer | Software Engineering | Rotterdam | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/c0de3331-2a9c-4e23-a807-dd2ccf860198/apply) |
 | Kpler | Fullstack Engineer | Software Engineering | United Kingdom | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/bc4338ab-5392-4b2b-bdc7-13ad466ad911/apply) |
 | Kpler | Full Stack Engineer | Software Engineering | United Kingdom | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/2601aa33-d727-4ca1-bfbb-92bfb4e9776b/apply) |
 | Kpler | Backend Engineer | Software Engineering | United Kingdom | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/187966a4-ec74-4e60-94ee-016ffdb95d11/apply) |
