@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-03 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-04 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 203 candidates (limit: 100). Region: france.
+Showing 100 of 207 candidates (limit: 100). Region: france.
 
 [Home](../README.md)
 
@@ -10,6 +10,11 @@ Showing 100 of 203 candidates (limit: 100). Region: france.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Développeur Python IA - F/H | Software Engineering | Neuilly-sur-Seine, IDF, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164995564-developpeur-python-ia-f-h) |
+| ONEY | Data Engineer IA / GenAI F/H | Data Engineering, AI Engineering | CROIX, Hauts-de-France, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/data-engineer-ia-genai-f-h) |
+| NEXTON | Développeur Fullstack Java / Angular – Spécialisé AEM (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000165097669-developpeur-fullstack-java-angular-specialise-aem-h-f-) |
+| Meritis | Développeur PHP (H/F) | Software Engineering | Sophia Antipolis, , France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165054798-developpeur-php-h-f-) |
+| Magellan | Développeur / Salesforce (H/F) | Software Engineering | Troyes, Grand Est, France | unknown | Experience level not confirmed | magellan | [Apply](https://jobs.smartrecruiters.com/Magellan/744000164979989-developpeur-salesforce-h-f-) |
 | NEXTON | Développeur Fullstack React/Flutter (CRO / A/B Testing) H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164793434-developpeur-fullstack-react-flutter-cro-a-b-testing-h-f) |
 | NEXTON | Developpeur PHP Symfony H/F  | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164802459-developpeur-php-symfony-h-f-) |
 | Meritis | Développeur Java Expérimenté (H/F) | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000164793529-developpeur-java-experimente-h-f-) |
@@ -105,8 +110,3 @@ Showing 100 of 203 candidates (limit: 100). Region: france.
 | Scalian | Développeur Backend Python H/F  | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112216757-developpeur-backend-python-h-f-) |
 | Scalian | Développeur Backend  H/F | Software Engineering | Villejuif, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000148189334-developpeur-backend-h-f) |
 | Scalian | Développeur Back-end Java - H/F  | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000130241409-developpeur-back-end-java-h-f-) |
-| Scalian | Développeur Back (H/F) | Software Engineering | Tourcoing, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000149555059-developpeur-back-h-f-) |
-| Scalian | Développeur Ansible / Automatisation Middleware – H/F | Software Engineering | Bruz (35170), , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000147979988-developpeur-ansible-automatisation-middleware-h-f) |
-| Scalian | Développeur Angular - F/H | Software Engineering | Ollioules, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000087828709-developpeur-angular-f-h) |
-| Scalian | Développeur Android expérimenté (H/F) | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000132881479-developpeur-android-experimente-h-f-) |
-| Scalian | Docteur - Développeur logiciel d'applications scientifiques - Langage Fortran | Software Engineering | Saint-Paul-lès-Durance, Provence-Alpes-Côte d’Azur, France, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000138649976-docteur-developpeur-logiciel-d-applications-scientifiques-langage-fortran) |
