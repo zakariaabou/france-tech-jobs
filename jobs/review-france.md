@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-06 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-07 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 100 of 205 candidates (limit: 100). Region: france.
 
