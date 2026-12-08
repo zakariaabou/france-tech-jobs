@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-07 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-08 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 205 candidates (limit: 100). Region: france.
+Showing 100 of 204 candidates (limit: 100). Region: france.
 
 [Home](../README.md)
 
@@ -68,7 +68,6 @@ Showing 100 of 205 candidates (limit: 100). Region: france.
 | Meritis | Développeur C#/Angular (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000160904458-developpeur-c-angular-h-f-) |
 | Scalian | Développeur Fullstack - Portail Collaborateurs F/H – CDI – Annecy | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000160571001-developpeur-fullstack-portail-collaborateurs-f-h-cdi-annecy) |
 | NEXTON | Développeur Java H/F | Software Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000160580584-developpeur-java-h-f) |
-| Scalian | Développeur Java / Spring Boot – Banque &amp; Paiements - Annecy F/H | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000159819029-developpeur-java-spring-boot-banque-paiements-annecy-f-h) |
 | INFINIT | Full Stack Software Engineer | Software Engineering | Paris | unknown | Experience level not confirmed | infinit | [Apply](https://jobs.lever.co/infinit/87b3ab76-0efd-4b4c-a00e-f9e39981999e/apply) |
 | BPCE Solutions Informatiques | Développeur (F/H) - Produit Souscriptions Digitales | Software Engineering | Villeurbanne, AUVERGNE-RHÔNE-ALPES, France \| Paris, Ile de France, France \| Bois-Guillaume, Normandie, France \| Saint-Herblain, Pays de la Loire, France \| Saint-Jean-de-la-Ruelle, Centre-Val de Loire, France \| Montigny-le-Bretonneux, Ile de France, France \| Aix-en-provence, Provence-Alpes-Côte d'Azur, France \| Caen, Normandie, France \| Reims, Grand Est, France \| Villeneuve-d'Ascq, Hauts-de-France, France \| BALMA, Occitanie, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/developpeur-f-h-produit-souscriptions-digitales) |
 | NEXTON | Dev/Data engineer DataLake (IP) H/F | Data Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000159622849-dev-data-engineer-datalake-ip-h-f) |
@@ -110,3 +109,4 @@ Showing 100 of 205 candidates (limit: 100). Region: france.
 | Scalian | Développeur Back-end Java - H/F  | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000130241409-developpeur-back-end-java-h-f-) |
 | Scalian | Développeur Back (H/F) | Software Engineering | Tourcoing, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000149555059-developpeur-back-h-f-) |
 | Scalian | Développeur Ansible / Automatisation Middleware – H/F | Software Engineering | Bruz (35170), , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000147979988-developpeur-ansible-automatisation-middleware-h-f) |
+| Scalian | Développeur Angular - F/H | Software Engineering | Ollioules, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000087828709-developpeur-angular-f-h) |

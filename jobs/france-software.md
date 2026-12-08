@@ -1,15 +1,15 @@
 # France: Software Engineering
 
-Last pipeline run: 2026-12-07 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-08 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Meritis | Développeur C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165763810-developpeur-c-h-f-) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
 | VO2 Group | \[VO2 Finance\] - Développeur IT Quant / DevOps | Paris, France | junior-mid | Unknown | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/vo2-group/7497abf8-5854-46de-9002-83688ea910e6/apply) |
 | NEXTON | Développeur Salesforce H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164065219-developpeur-salesforce-h-f) |
-| Meritis | Développeur C++ (H/F) | Valbonne, Provence-Alpes-Côte d'Azur, France | junior-mid | Unknown | Full-time | hybrid | 2026-11-17 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000162009819-developpeur-c-h-f-) |
 | Scalian | Ingénieur logiciel embarqué (H/F) | Valence, Auvergne-Rhône-Alpes, France | mid | Unknown | Full-time | Unknown | 2026-07-01 | [Apply](https://jobs.smartrecruiters.com/Scalian/744000135307535-ingenieur-logiciel-embarque-h-f-) |
 | Scalian | Développeur PHP Symfony Nucléaire  | Rians, Provence-Alpes-Côte d'Azur, France | junior | Permanent contract | Full-time | Unknown | 2025-11-06 | [Apply](https://jobs.smartrecruiters.com/Scalian/744000091967935-developpeur-php-symfony-nucleaire-) |
 | Theodo | Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech | Paris | junior | CDI | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/theodo/86f6912f-70aa-4b62-8933-da41e85c61e7/apply) |

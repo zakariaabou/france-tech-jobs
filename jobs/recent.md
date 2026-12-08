@@ -1,11 +1,12 @@
 # Recently added
 
-Last pipeline run: 2026-12-07 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-08 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Meritis | Développeur C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165763810-developpeur-c-h-f-) |
 | Sia | Machine learning Engineer | Amsterdam, NH, Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165198274-machine-learning-engineer) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
 | Sia | Machine learning Engineer | Rotterdam, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165005155-machine-learning-engineer) |
