@@ -1,13 +1,20 @@
 # Recently added
 
-Last pipeline run: 2026-12-08 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-09 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sia | Machine learning Engineer | Rotterdam, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165981450-machine-learning-engineer) |
+| Sia | Machine learning Engineer | Maastricht, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165983839-machine-learning-engineer) |
+| Sia | Machine learning Engineer | Amsterdam, NH, Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165985139-machine-learning-engineer) |
+| Sia | Machine Learning Engineer | Brussels, , Belgium | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165982081-machine-learning-engineer) |
+| Sia | Machine Learning Engineer | Antwerp, , Belgium | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165983769-machine-learning-engineer) |
+| Sia | Data Engineer Consultant -  | Amsterdam, NH, Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165982632-data-engineer-consultant-) |
+| Sia | Consultant Data Engineer | Antwerp, , Belgium | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165980700-consultant-data-engineer) |
+| Sia | Consultant Data Engineer | Amsterdam, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165981659-consultant-data-engineer) |
+| Sia | Consultant Data Engineer | Brussels, , Belgium | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165982495-consultant-data-engineer) |
+| Sia | Consultant Data Engineer | Maastricht, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165984024-consultant-data-engineer) |
 | Meritis | Développeur C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165763810-developpeur-c-h-f-) |
-| Sia | Machine learning Engineer | Amsterdam, NH, Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165198274-machine-learning-engineer) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
-| Sia | Machine learning Engineer | Rotterdam, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165005155-machine-learning-engineer) |
-| VO2 Group | \[VO2 Finance\] - Développeur IT Quant / DevOps | Paris, France | junior-mid | Unknown | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/vo2-group/7497abf8-5854-46de-9002-83688ea910e6/apply) |
