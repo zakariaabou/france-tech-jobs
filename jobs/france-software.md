@@ -1,11 +1,12 @@
 # France: Software Engineering
 
-Last pipeline run: 2026-12-09 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-10 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| NEXTON | Développeur Java Spring Boot Confirmé H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000166227723-developpeur-java-spring-boot-confirme-h-f) |
 | Meritis | Développeur C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165763810-developpeur-c-h-f-) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
 | VO2 Group | \[VO2 Finance\] - Développeur IT Quant / DevOps | Paris, France | junior-mid | Unknown | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/vo2-group/7497abf8-5854-46de-9002-83688ea910e6/apply) |

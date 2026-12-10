@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-09 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-10 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 208 candidates (limit: 100). Region: france.
+Showing 100 of 207 candidates (limit: 100). Region: france.
 
 [Home](../README.md)
 
@@ -10,6 +10,11 @@ Showing 100 of 208 candidates (limit: 100). Region: france.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sia | Data Engineer | Data Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000166156299-data-engineer) |
+| Meritis | Développeur python Banque (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166193906-developpeur-python-banque-h-f-) |
+| Meritis | Développeur C#/Angular (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166197528-developpeur-c-angular-h-f-) |
+| Meritis | Développeur C# Finance (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166187429-developpeur-c-finance-h-f-) |
+| Meritis | Développeur Backend - IA Générative (H/F) | AI Engineering, Software Engineering | Valbonne, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166224659-developpeur-backend-ia-generative-h-f-) |
 | Scalian | Développeur full stack H/F | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000165945836-developpeur-full-stack-h-f) |
 | Scalian |  Développeur Java / Spring Boot - Crédit - F/H – Lyon | Software Engineering | Champagne-au-Mont-d'Or, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166003489--developpeur-java-spring-boot-credit-f-h-lyon) |
 | Pigment | Software Engineer (Compute) | Software Engineering | France | unknown | Experience level not confirmed | pigment | [Apply](https://jobs.lever.co/pigment/87fc3651-cbb0-4236-8bc2-b3e86f238261/apply) |
@@ -37,11 +42,8 @@ Showing 100 of 208 candidates (limit: 100). Region: france.
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Lyon, Auvergne-Rhône-Alpes, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066005-developpeur-java-angular-h-f) |
 | NEXTON | Développeur Full Stack Java / React H/F | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066614-developpeur-full-stack-java-react-h-f) |
 | Meritis | Développeur IA (H/F) | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000164011399-developpeur-ia-h-f-) |
-| Iliad / Free |  Go Backend Developer - Paris - H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000164077260--go-backend-developer-paris-h-f) |
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163883189-developpeur-java-angular-h-f) |
 | NEXTON | Machine Learning Engineer H/F | AI Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163695652-machine-learning-engineer-h-f) |
-| Meritis | Développeur python Banque (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163706019-developpeur-python-banque-h-f-) |
-| Meritis | Développeur C# Finance (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163683538-developpeur-c-finance-h-f-) |
 | Scalian | Développeur Java F/H \| Secteur Énergie - Lyon | Software Engineering | Lyon, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000163407624-developpeur-java-f-h-secteur-energie-lyon) |
 | Meritis | Développeur Java/Angular Collatéral (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163474528-developpeur-java-angular-collateral-h-f-) |
 | NEXTON | Développeur Fullstack Node.js H/F | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163254660-developpeur-fullstack-node-js-h-f) |
@@ -60,7 +62,6 @@ Showing 100 of 208 candidates (limit: 100). Region: france.
 | Doctrine | Experienced Data Engineer (squad Thémis) | Data Engineering | Paris | unknown | Experience level not confirmed | doctrine | [Apply](https://jobs.lever.co/doctrine/e5f86424-e6de-4e1f-84ab-526be83d474b/apply) |
 | Scaleway | Software Engineer AI Inference | Software Engineering | Paris | unknown | Experience level not confirmed | scaleway | [Apply](https://jobs.lever.co/scaleway/7153d3ba-739e-453d-bc12-fb35462be691/apply) |
 | NEXTON | Data Engineer H/F | Data Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000161857649-data-engineer-h-f) |
-| Sia | Data Engineer | Data Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000161494024-data-engineer) |
 | Scalian | Data Engineer  H/F | Data Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112213189-data-engineer-h-f) |
 | Mirakl Labs | Data Engineer (CDI) | Data Engineering | Paris, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6261076004) |
 | Iliad / Free | Platform Engineer / SRE - Paris - H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000149547384-platform-engineer-sre-paris-h-f) |
@@ -69,8 +70,6 @@ Showing 100 of 208 candidates (limit: 100). Region: france.
 | Scalian | Développeur angular H/F  | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000161313509-developpeur-angular-h-f-) |
 | NEXTON | AI Engineer H/F | AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000161342419-ai-engineer-h-f) |
 | Scalian | Développeur Java - Confirmé(e) (F/H) | Software Engineering | LYON, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000160824085-developpeur-java-confirme-e-f-h-) |
-| NEXTON | Data Engineer H/F | Data Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000160899389-data-engineer-h-f) |
-| Meritis | Développeur C#/Angular (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000160904458-developpeur-c-angular-h-f-) |
 | Scalian | Développeur Fullstack - Portail Collaborateurs F/H – CDI – Annecy | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000160571001-developpeur-fullstack-portail-collaborateurs-f-h-cdi-annecy) |
 | NEXTON | Développeur Java H/F | Software Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000160580584-developpeur-java-h-f) |
 | INFINIT | Full Stack Software Engineer | Software Engineering | Paris | unknown | Experience level not confirmed | infinit | [Apply](https://jobs.lever.co/infinit/87b3ab76-0efd-4b4c-a00e-f9e39981999e/apply) |
@@ -110,3 +109,4 @@ Showing 100 of 208 candidates (limit: 100). Region: france.
 | Scalian | Développeur C# - AVIGNON (H/F) | Software Engineering | Avignon, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000082266735-developpeur-c-avignon-h-f-) |
 | Scalian | Développeur C# - AIX EN PROVENCE (H/F) | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000082266315-developpeur-c-aix-en-provence-h-f-) |
 | Scalian | Développeur Backend Python H/F  | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112216757-developpeur-backend-python-h-f-) |
+| Scalian | Développeur Backend  H/F | Software Engineering | Villejuif, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000148189334-developpeur-backend-h-f) |
