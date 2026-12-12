@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-11 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-12 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 245 candidates (limit: 100). France appears first, followed by international and unknown locations.
+Showing 100 of 244 candidates (limit: 100). France appears first, followed by international and unknown locations.
 
 [Home](../README.md)
 
@@ -10,6 +10,7 @@ Showing 100 of 245 candidates (limit: 100). France appears first, followed by in
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Meritis | Data Engineer - Microsoft Fabric (H/F) | Data Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166604771-data-engineer-microsoft-fabric-h-f-) |
 | Meritis | Développeur Java (H/F) | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166398129-developpeur-java-h-f-) |
 | Iliad / Free | Java Software Engineer – Montpellier – H/F | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000166465622-java-software-engineer-montpellier-h-f) |
 | Sia | Data Engineer | Data Engineering | Paris, IDF, France | unknown | Experience level not confirmed | sia | [Apply](https://jobs.smartrecruiters.com/Sia/744000166156299-data-engineer) |
@@ -42,7 +43,6 @@ Showing 100 of 245 candidates (limit: 100). France appears first, followed by in
 | Scaleway | Storage - Software Engineer - Block | Software Engineering | Paris | unknown | Experience level not confirmed | scaleway | [Apply](https://jobs.lever.co/scaleway/3987b419-9c8e-4633-a688-d8d93749d348/apply) |
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Lyon, Auvergne-Rhône-Alpes, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066005-developpeur-java-angular-h-f) |
 | NEXTON | Développeur Full Stack Java / React H/F | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164066614-developpeur-full-stack-java-react-h-f) |
-| Meritis | Développeur IA (H/F) | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000164011399-developpeur-ia-h-f-) |
 | NEXTON | Développeur Java / Angular H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163883189-developpeur-java-angular-h-f) |
 | NEXTON | Machine Learning Engineer H/F | AI Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163695652-machine-learning-engineer-h-f) |
 | Scalian | Développeur Java F/H \| Secteur Énergie - Lyon | Software Engineering | Lyon, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000163407624-developpeur-java-f-h-secteur-energie-lyon) |
@@ -67,7 +67,6 @@ Showing 100 of 245 candidates (limit: 100). France appears first, followed by in
 | Iliad / Free | Platform Engineer / SRE  - Montpellier - H/F | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000149549209-platform-engineer-sre-montpellier-h-f) |
 | Iliad / Free | Développeur Full stack | Software Engineering | Marseille, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000103324862-developpeur-full-stack) |
 | Scalian | Développeur angular H/F  | Software Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000161313509-developpeur-angular-h-f-) |
-| NEXTON | AI Engineer H/F | AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000161342419-ai-engineer-h-f) |
 | Scalian | Développeur Java - Confirmé(e) (F/H) | Software Engineering | LYON, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000160824085-developpeur-java-confirme-e-f-h-) |
 | Scalian | Développeur Fullstack - Portail Collaborateurs F/H – CDI – Annecy | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000160571001-developpeur-fullstack-portail-collaborateurs-f-h-cdi-annecy) |
 | NEXTON | Développeur Java H/F | Software Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000160580584-developpeur-java-h-f) |
@@ -110,3 +109,4 @@ Showing 100 of 245 candidates (limit: 100). France appears first, followed by in
 | Scalian | Développeur Backend Python H/F  | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112216757-developpeur-backend-python-h-f-) |
 | Scalian | Développeur Backend  H/F | Software Engineering | Villejuif, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000148189334-developpeur-backend-h-f) |
 | Scalian | Développeur Back-end Java - H/F  | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000130241409-developpeur-back-end-java-h-f-) |
+| Scalian | Développeur Back (H/F) | Software Engineering | Tourcoing, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000149555059-developpeur-back-h-f-) |
