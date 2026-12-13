@@ -1,6 +1,6 @@
 # Recently added
 
-Last pipeline run: 2026-12-12 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-13 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
@@ -19,4 +19,3 @@ Last pipeline run: 2026-12-12 (UTC). Only currently confirmed listings are shown
 | Sia | Consultant Data Engineer | Brussels, , Belgium | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165982495-consultant-data-engineer) |
 | Sia | Consultant Data Engineer | Maastricht, , Netherlands | junior-mid | Unknown | Full-time | hybrid | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165984024-consultant-data-engineer) |
 | Meritis | Développeur C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000165763810-developpeur-c-h-f-) |
-| Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
