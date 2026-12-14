@@ -1,6 +1,6 @@
 # France: AI Engineering
 
-Last pipeline run: 2026-12-13 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-14 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
