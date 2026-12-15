@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-14 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-15 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 243 candidates (limit: 100). France appears first, followed by international and unknown locations.
+Showing 100 of 245 candidates (limit: 100). France appears first, followed by international and unknown locations.
 
 [Home](../README.md)
 
@@ -10,6 +10,10 @@ Showing 100 of 243 candidates (limit: 100). France appears first, followed by in
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Développeur Angular / Node.js - Annecy F/H | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166902690-developpeur-angular-node-js-annecy-f-h) |
+| NEXTON | Développeur Infra / Cloud-Native (Kubernetes / OpenShift) H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000166981901-developpeur-infra-cloud-native-kubernetes-openshift-h-f) |
+| NEXTON | Data Scientist / Développeur IA H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000166904979-data-scientist-developpeur-ia-h-f) |
+| BPCE Solutions Informatiques | Développeur (H/F) - CONNAISSANCE CLIENT PART MYSYS | Software Engineering | Aix-en-provence, Provence-Alpes-Côte d'Azur, France \| Bois-Guillaume, Normandie, France \| Saint-Jean-de-la-Ruelle, Centre-Val de Loire, France \| Montigny-le-Bretonneux, Ile de France, France \| Villeneuve-d'Ascq, Hauts-de-France, France \| Caen, Normandie, France \| Paris, Ile de France, France \| BALMA, Occitanie, France \| Villeurbanne, AUVERGNE-RHÔNE-ALPES, France \| Reims, Grand Est, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/developpeur-h-f-connaissance-client-part-mysys) |
 | Meritis | Data Engineer - Microsoft Fabric (H/F) | Data Engineering | Aix-en-Provence, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166604771-data-engineer-microsoft-fabric-h-f-) |
 | Meritis | Développeur Java (H/F) | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166398129-developpeur-java-h-f-) |
 | Iliad / Free | Java Software Engineer – Montpellier – H/F | Software Engineering | Montpellier, Occitanie, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000166465622-java-software-engineer-montpellier-h-f) |
@@ -49,7 +53,6 @@ Showing 100 of 243 candidates (limit: 100). France appears first, followed by in
 | Meritis | Développeur Java/Angular Collatéral (H/F) | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | meritis | [Apply](https://jobs.smartrecruiters.com/Meritis/744000163474528-developpeur-java-angular-collateral-h-f-) |
 | NEXTON | Développeur Fullstack Node.js H/F | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000163254660-developpeur-fullstack-node-js-h-f) |
 | Magellan | Ingénieur IA Générative AWS (H/F) | AI Engineering | Massy, IDF, France | unknown | Experience level not confirmed | magellan | [Apply](https://jobs.smartrecruiters.com/Magellan/744000163181859-ingenieur-ia-generative-aws-h-f-) |
-| Scalian | Développeur Angular / Node.js - Annecy F/H | Software Engineering | Annecy, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162681169-developpeur-angular-node-js-annecy-f-h) |
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Paris, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267144004) |
 | Mirakl Labs | MLOps Engineer (CDI) | AI Engineering | Bordeaux, France | unknown | Experience level not confirmed | mirakl-labs | [Apply](https://job-boards.greenhouse.io/mirakllabs/jobs/6267146004) |
 | Caisse d'Epargne Hauts de France | IA Engineer (H/F) | AI Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | bpce-open-data | [Apply](https://recrutement.bpce.fr/job/ia-engineer-h-f) |
@@ -97,7 +100,6 @@ Showing 100 of 243 candidates (limit: 100). France appears first, followed by in
 | Scalian | Développeur JAVA - AIX EN PROVENCE (H/F) | Software Engineering | aix-en-provence, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000082202618-developpeur-java-aix-en-provence-h-f-) |
 | Scalian | Développeur JAVA (H/F) | Software Engineering | Aix-en-Provence, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000139977340-developpeur-java-h-f-) |
 | Scalian | Développeur JAVA (H/F) | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000139986329-developpeur-java-h-f-) |
-| Scalian | Développeur Fullstack Vue.js / PHP (H/F) | Software Engineering | Rennes, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000142109309-developpeur-fullstack-vue-js-php-h-f-) |
 | Scalian | Développeur Fullstack - Angular / Node (H/F) | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000130241169-developpeur-fullstack-angular-node-h-f-) |
 | Scalian | Développeur C++ H/F | Software Engineering | Ollioules, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000082687426-developpeur-c-h-f) |
 | Scalian | Développeur C# / .NET - Strasbourg (H/F) | Software Engineering | Strasbourg, Grand Est, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000155044968-developpeur-c-net-strasbourg-h-f-) |
@@ -108,5 +110,3 @@ Showing 100 of 243 candidates (limit: 100). France appears first, followed by in
 | Scalian | Développeur Backend Python H/F  | Software Engineering | Lille, Hauts-de-France, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112216757-developpeur-backend-python-h-f-) |
 | Scalian | Développeur Backend  H/F | Software Engineering | Villejuif, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000148189334-developpeur-backend-h-f) |
 | Scalian | Développeur Back-end Java - H/F  | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000130241409-developpeur-back-end-java-h-f-) |
-| Scalian | Développeur Back (H/F) | Software Engineering | Tourcoing, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000149555059-developpeur-back-h-f-) |
-| Scalian | Développeur Ansible / Automatisation Middleware – H/F | Software Engineering | Bruz (35170), , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000147979988-developpeur-ansible-automatisation-middleware-h-f) |

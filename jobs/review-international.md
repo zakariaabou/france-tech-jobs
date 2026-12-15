@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-14 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-15 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 33 of 33 candidates (limit: 100). Region: international.
 
@@ -10,8 +10,8 @@ Showing 33 of 33 candidates (limit: 100). Region: international.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Embedded Software Engineer | Software Engineering | MI, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166927309-embedded-software-engineer) |
 | Scalian | Embedded Software Developer | Software Engineering | Roma, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166666269-embedded-software-developer) |
-| Scalian | Embedded Software Engineer | Software Engineering | MI, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164778589-embedded-software-engineer) |
 | Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | AI Engineering | United States | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
 | Mendix | Enterprise AI Engineer - EMEA - Intelligence Center X | AI Engineering | Rotterdam | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/3be1cbcf-1ab4-4309-a764-2c336d1f7f37/apply) |
 | Kpler | Data Engineer (Natural Gas) | Data Engineering | United States | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373/apply) |
