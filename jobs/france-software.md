@@ -1,12 +1,12 @@
 # France: Software Engineering
 
-Last pipeline run: 2026-12-16 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-17 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
 | Company | Role | Location | Experience | Contract | Schedule | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Meritis | Software engineer C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-14 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000166910656-software-engineer-c-h-f-) |
+| Meritis | Software engineer C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000167444548-software-engineer-c-h-f-) |
 | NEXTON | Développeur Java Spring Boot Confirmé H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000166227723-developpeur-java-spring-boot-confirme-h-f) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
 | NEXTON | Développeur Salesforce H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164065219-developpeur-salesforce-h-f) |
