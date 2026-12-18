@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-17 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-18 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 7 of 7 candidates (limit: 100). Region: unknown.
 
@@ -10,7 +10,7 @@ Showing 7 of 7 candidates (limit: 100). Region: unknown.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Magellan | Développeur / Salesforce (H/F) | Software Engineering | Quatre Bornes, Maurice, Mauritius | unknown | Experience level not confirmed; Location not confirmed | magellan | [Apply](https://jobs.smartrecruiters.com/Magellan/744000164978879-developpeur-salesforce-h-f-) |
+| Magellan | Développeur / Salesforce (H/F) | Software Engineering | Quatre Bornes, Maurice, Mauritius | unknown | Experience level not confirmed; Location not confirmed | magellan | [Apply](https://jobs.smartrecruiters.com/Magellan/744000167632119-developpeur-salesforce-h-f-) |
 | Scalian | Software Engineer – Expert Migration &amp; Automation | Software Engineering | Casablanca, Casablanca-Settat, Morocco | unknown | Experience level not confirmed; Location not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000112695326-software-engineer-expert-migration-automation) |
 | Theodo | Full Stack Software Engineer  - Cape Town | Software Engineering | Cape Town | mid | Location not confirmed | theodo | [Apply](https://jobs.lever.co/theodo/31633ba7-be82-4389-9eec-f045bf258bf8/apply) |
 | Theodo | Frontend Software Engineer  - Cape Town | Software Engineering | Cape Town | mid | Location not confirmed | theodo | [Apply](https://jobs.lever.co/theodo/b377a1f5-1f53-4498-b7d2-a175b8fd0a9f/apply) |
