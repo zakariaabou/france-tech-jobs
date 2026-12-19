@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-18 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-19 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 31 of 31 candidates (limit: 100). Region: international.
+Showing 32 of 32 candidates (limit: 100). Region: international.
 
 [Home](../README.md)
 
@@ -10,6 +10,7 @@ Showing 31 of 31 candidates (limit: 100). Region: international.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Data Engineer | Data Engineering | Milano, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000167934034-data-engineer) |
 | Scalian | Embedded Software Engineer | Software Engineering | MI, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166927309-embedded-software-engineer) |
 | Scalian | Embedded Software Developer | Software Engineering | Roma, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166666269-embedded-software-developer) |
 | Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | AI Engineering | United States | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
