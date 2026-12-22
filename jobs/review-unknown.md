@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-21 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-22 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 7 of 7 candidates (limit: 100). Region: unknown.
+Showing 5 of 5 candidates (limit: 100). Region: unknown.
 
 [Home](../README.md)
 
@@ -15,5 +15,3 @@ Showing 7 of 7 candidates (limit: 100). Region: unknown.
 | Theodo | Full Stack Software Engineer  - Cape Town | Software Engineering | Cape Town | mid | Location not confirmed | theodo | [Apply](https://jobs.lever.co/theodo/31633ba7-be82-4389-9eec-f045bf258bf8/apply) |
 | Theodo | Frontend Software Engineer  - Cape Town | Software Engineering | Cape Town | mid | Location not confirmed | theodo | [Apply](https://jobs.lever.co/theodo/b377a1f5-1f53-4498-b7d2-a175b8fd0a9f/apply) |
 | Kpler | Fullstack Engineer | Software Engineering | Greece | unknown | Experience level not confirmed; Location not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/f317019a-942b-4280-8699-e1f19084effe/apply) |
-| Kpler | Full Stack Engineer | Software Engineering | Athens | unknown | Experience level not confirmed; Location not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/6ac79b30-6b3b-4934-a603-7a5ed57fa379/apply) |
-| Kpler | Backend Engineer - Commodities | Software Engineering | Greece | junior-mid | Location not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/aee5db97-5ade-4893-9b09-4e630e0288cf/apply) |
