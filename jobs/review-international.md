@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-23 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-24 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 32 of 32 candidates (limit: 100). Region: international.
+Showing 33 of 33 candidates (limit: 100). Region: international.
 
 [Home](../README.md)
 
@@ -10,6 +10,7 @@ Showing 32 of 32 candidates (limit: 100). Region: international.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian |  Software Engineer – Cybersecurity &amp; AI/ML (M/F) | Software Engineering | Tubize, , Belgium | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168755997--software-engineer-cybersecurity-ai-ml-m-f-) |
 | Scalian | Data Engineer | Data Engineering | Milano, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168493159-data-engineer) |
 | Scalian | DO-178C Embedded Software Developer | Software Engineering | Montreal, , Canada | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168616349-do-178c-embedded-software-developer) |
 | Scalian | Embedded Software Engineer | Software Engineering | MI, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000166927309-embedded-software-engineer) |
