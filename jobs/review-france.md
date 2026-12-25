@@ -1,6 +1,6 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-24 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-25 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
 Showing 100 of 189 candidates (limit: 100). Region: france.
 
@@ -10,6 +10,8 @@ Showing 100 of 189 candidates (limit: 100). Region: france.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168868195-ingenieur-logiciel-embarque-h-f) |
+| Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168872039-developpeur-c-rust-h-f-) |
 | Scalian | Développeur web F/H | Software Engineering | Montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168570332-developpeur-web-f-h) |
 | NEXTON | Développeur Java H/F | Software Engineering | Bordeaux, Nouvelle-Aquitaine, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000168501516-developpeur-java-h-f) |
 | NEXTON | Développeur Fullstack Confirmé Java/Angular H/F | Software Engineering | Mougins, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000168509609-developpeur-fullstack-confirme-java-angular-h-f) |
@@ -66,8 +68,6 @@ Showing 100 of 189 candidates (limit: 100). Region: france.
 | NEXTON | Développeur Fullstack React/Flutter (CRO / A/B Testing) H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164793434-developpeur-fullstack-react-flutter-cro-a-b-testing-h-f) |
 | NEXTON | Developpeur PHP Symfony H/F  | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164802459-developpeur-php-symfony-h-f-) |
 | Decathlon Digital | Backend Java Software engineer (f/m/d) | Software Engineering | Villeneuve-d'Ascq, Nord, France | unknown | Experience level not confirmed | decathlon-digital | [Apply](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5057307101) |
-| Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164511459-ingenieur-logiciel-embarque-h-f) |
-| Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164507974-developpeur-c-rust-h-f-) |
 | SFEIR | Java Software Engineer – Deviens un développeur augmenté | Software Engineering | Bordeaux | unknown | Experience level not confirmed | sfeir | [Apply](https://jobs.lever.co/sfeir/c772ea19-47df-4822-9781-2f9b7ff32688/apply) |
 | Scalian | Data Engineer H/F | Data Engineering | Vannes, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000164355599-data-engineer-h-f) |
 | NEXTON | Data Engineer IA Générative H/F | Data Engineering, AI Engineering | Paris, IDF, France | unknown | Experience level not confirmed | nexton | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164323516-data-engineer-ia-generative-h-f) |
