@@ -1,6 +1,6 @@
 # France: Software Engineering
 
-Last pipeline run: 2026-12-26 (UTC). Only currently confirmed listings are shown.
+Last pipeline run: 2026-12-27 (UTC). Only currently confirmed listings are shown.
 
 [Home](../README.md)
 
@@ -9,7 +9,6 @@ Last pipeline run: 2026-12-26 (UTC). Only currently confirmed listings are shown
 | Meritis | Software engineer C++ (H/F)  | Valbonne, , France | junior-mid | Unknown | Full-time | hybrid | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/Meritis/744000167444548-software-engineer-c-h-f-) |
 | NEXTON | Développeur Java Spring Boot Confirmé H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000166227723-developpeur-java-spring-boot-confirme-h-f) |
 | Sia | Junior Software Engineer | Paris, IDF, France | junior | Unknown | Full-time | Unknown | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165200911-junior-software-engineer) |
-| NEXTON | Développeur Salesforce H/F | Paris, IDF, France | mid | Unknown | Full-time | Unknown | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/NEXTON/744000164065219-developpeur-salesforce-h-f) |
 | Scalian | Ingénieur logiciel embarqué (H/F) | Valence, Auvergne-Rhône-Alpes, France | mid | Unknown | Full-time | Unknown | 2026-07-01 | [Apply](https://jobs.smartrecruiters.com/Scalian/744000135307535-ingenieur-logiciel-embarque-h-f-) |
 | Scalian | Développeur PHP Symfony Nucléaire  | Rians, Provence-Alpes-Côte d'Azur, France | junior | Permanent contract | Full-time | Unknown | 2025-11-06 | [Apply](https://jobs.smartrecruiters.com/Scalian/744000091967935-developpeur-php-symfony-nucleaire-) |
 | Theodo | Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech | Paris | junior | CDI | Unknown | hybrid | Unknown | [Apply](https://jobs.lever.co/theodo/86f6912f-70aa-4b62-8933-da41e85c61e7/apply) |
