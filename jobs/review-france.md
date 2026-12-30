@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-29 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2026-12-30 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 100 of 183 candidates (limit: 100). Region: france.
+Showing 100 of 184 candidates (limit: 100). Region: france.
 
 [Home](../README.md)
 
@@ -10,6 +10,7 @@ Showing 100 of 183 candidates (limit: 100). Region: france.
 
 | Company | Role | Categories | Location | Experience | Review reason | Sources | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Iliad / Free | Développeur PHP Symfony - Paris - H/F | Software Engineering | Paris, IDF, France | unknown | Experience level not confirmed | iliad-free | [Apply](https://jobs.smartrecruiters.com/Iliad-Free/744000169240556-developpeur-php-symfony-paris-h-f) |
 | Teads | Join our Software Engineer Talent Network | Software Engineering | Montpellier | unknown | Experience level not confirmed | teads | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089518101) |
 | Scalian | Ingénieur logiciel embarqué  H/F | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168868195-ingenieur-logiciel-embarque-h-f) |
 | Scalian | Développeur C++ / Rust H/F  | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000168872039-developpeur-c-rust-h-f-) |
@@ -109,4 +110,3 @@ Showing 100 of 183 candidates (limit: 100). Region: france.
 | Scalian | Développeur java angular - F/H | Software Engineering | Ollioules, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000110201066-developpeur-java-angular-f-h) |
 | Scalian | Développeur java - F/H  | Software Engineering | Ollioules, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000158250289-developpeur-java-f-h-) |
 | Scalian | Développeur iOS expérimenté (H/F) | Software Engineering | montpellier, , France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000132882959-developpeur-ios-experimente-h-f-) |
-| Scalian | Développeur embarqué - F/H | Software Engineering | Vitrolles, Provence-Alpes-Côte d'Azur, France | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000115844397-developpeur-embarque-f-h) |
