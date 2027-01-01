@@ -1,8 +1,8 @@
 # Potential matches — verify requirements
 
-Last pipeline run: 2026-12-31 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
+Last pipeline run: 2027-01-01 (UTC). These active listings require review; eligibility and work authorization are not confirmed.
 
-Showing 32 of 32 candidates (limit: 100). Region: international.
+Showing 31 of 31 candidates (limit: 100). Region: international.
 
 [Home](../README.md)
 
@@ -19,7 +19,6 @@ Showing 32 of 32 candidates (limit: 100). Region: international.
 | Mendix | Enterprise AI Engineer - EMEA - Intelligence Center X | AI Engineering | Rotterdam | unknown | Experience level not confirmed | mendix | [Apply](https://jobs.lever.co/mendix/3be1cbcf-1ab4-4309-a764-2c336d1f7f37/apply) |
 | Kpler | Data Engineer (Natural Gas) | Data Engineering | United States | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373/apply) |
 | Kpler | Data Engineer | Data Engineering | United Kingdom | unknown | Experience level not confirmed | kpler | [Apply](https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237/apply) |
-| Scalian | Software Developer | Software Engineering | Modena, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000162324190-software-developer) |
 | INFINIT | Full Stack Software Engineer | Software Engineering | London | unknown | Experience level not confirmed | infinit | [Apply](https://jobs.lever.co/infinit/92090d39-0235-4729-a52a-a7ccacfdada7/apply) |
 | INFINIT | Full Stack Software Engineer | Software Engineering | Madrid | unknown | Experience level not confirmed | infinit | [Apply](https://jobs.lever.co/infinit/68acdfdd-68af-4b84-aa1c-61d13435a9db/apply) |
 | Scalian | SOFTWARE DEVELOPER - CATEGORIE PROTETTE L68/99 | Software Engineering | Roma, , Italy | unknown | Experience level not confirmed | scalian | [Apply](https://jobs.smartrecruiters.com/Scalian/744000158796997-software-developer-categorie-protette-l68-99) |
